@@ -1,0 +1,8 @@
+tensorflow>=2.17
+numpy>=1.26
+pandas>=2.2
+matplotlib>=3.9
+seaborn>=0.13
+scikit-learn>=1.5
+pillow>=10.4
+gradio>=4.40
